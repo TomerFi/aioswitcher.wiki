@@ -1,15 +1,15 @@
 # Supported Devices List
 
-| Name                 | Link                            | Included in version |
-| -------------------- | :-----------------------------: | :-----------------: |
-| Switcher V2          | [product][switcher-v2]          | 1.0.0               |
-| Switcher Mini        | [product][switcher-mini]        | 1.0.0               |
-| Switcher Touch (V3)  | [product][switcher-touch]       | 1.0.0               |
-| Switcher V4          | [product][switcher-v4]          | 1.0.0               |
-| Switcher Power Plug  | [product][switcher-power-plug]  | 2.0.0               |
-| Switcher Breeze      | [product][switcher-breeze]      | 3.0.0 (not ga yet)  |
-| Switcher Runner      | [product][switcher-runner]      | 3.0.0 (not ga yet)  |
-| Switcher Runner Mini | [product][switcher-runner-mini] | 3.0.0 (not ga yet)  |
+| Name                 | Link                            | Included from version |
+| -------------------- | :-----------------------------: | :-------------------: |
+| Switcher V2          | [product][switcher-v2]          | 1.x.x                 |
+| Switcher Mini        | [product][switcher-mini]        | 1.x.x                 |
+| Switcher Touch (V3)  | [product][switcher-touch]       | 1.x.x                 |
+| Switcher V4          | [product][switcher-v4]          | 1.x.x                 |
+| Switcher Power Plug  | [product][switcher-power-plug]  | 2.x.x                 |
+| Switcher Breeze      | [product][switcher-breeze]      | 3.x.x                 |
+| Switcher Runner      | [product][switcher-runner]      | 3.x.x                 |
+| Switcher Runner Mini | [product][switcher-runner-mini] | 3.x.x                 |
 
 
 
