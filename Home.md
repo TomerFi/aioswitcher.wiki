@@ -1,3 +1,9 @@
+<strong>
+NOTE: For newer Switcher devices such as: Runner S11 you need to have a Token for communicating with devices.
+</strong>
+
+You can get it here: https://switcher.co.il/GetKey or by using scripts/get_token.py script
+
 # Supported Devices List
 
 | Name                 | Link                            | Included from version |
