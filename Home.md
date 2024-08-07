@@ -1,8 +1,8 @@
 <strong>
-NOTE: For newer Switcher devices such as: Runner S11 you need to have a Token for communicating with devices.
+NOTE: For newer Switcher devices, such as Runner S11, you need a Token to communicate with them.
 </strong>
 
-You can get it here: https://switcher.co.il/GetKey
+You can get the token here: https://switcher.co.il/GetKey
 
 # Supported Devices List
 
@@ -16,7 +16,7 @@ You can get it here: https://switcher.co.il/GetKey
 | Switcher Breeze      | [product][switcher-breeze]      | 3.x.x                 |
 | Switcher Runner      | [product][switcher-runner]      | 3.x.x                 |
 | Switcher Runner Mini | [product][switcher-runner-mini] | 3.x.x                 |
-
+| Switcher Runner S11  | [product][switcher-runner-s11]  | 4.x.x                 |
 
 
 [switcher-v2]: https://switcher.co.il/%D7%9E%D7%95%D7%A6%D7%A8/%d7%a1%d7%95%d7%95%d7%99%d7%a6%d7%a8/
@@ -27,3 +27,4 @@ You can get it here: https://switcher.co.il/GetKey
 [switcher-breeze]: https://switcher.co.il/%D7%9E%D7%95%D7%A6%D7%A8/switcher-breeze/
 [switcher-runner]: https://switcher.co.il/%D7%9E%D7%95%D7%A6%D7%A8/switcher-runner/
 [switcher-runner-mini]: https://switcher.co.il/%D7%9E%D7%95%D7%A6%D7%A8/switcher-runner-55/ 
+[switcher-runner-s11]: https://switcher.co.il/%D7%9E%D7%95%D7%A6%D7%A8/runner-lights-s11/
