@@ -17,6 +17,7 @@ You can get the token here: https://switcher.co.il/GetKey
 | Switcher Runner      | [product][switcher-runner]      | 3.x.x                 |
 | Switcher Runner Mini | [product][switcher-runner-mini] | 3.x.x                 |
 | Switcher Runner S11  | [product][switcher-runner-s11]  | 4.x.x                 |
+| Switcher Runner S12  | [product][switcher-runner-s12]  | 4.x.x                 |
 
 
 [switcher-v2]: https://switcher.co.il/%D7%9E%D7%95%D7%A6%D7%A8/%d7%a1%d7%95%d7%95%d7%99%d7%a6%d7%a8/
@@ -28,3 +29,4 @@ You can get the token here: https://switcher.co.il/GetKey
 [switcher-runner]: https://switcher.co.il/%D7%9E%D7%95%D7%A6%D7%A8/switcher-runner/
 [switcher-runner-mini]: https://switcher.co.il/%D7%9E%D7%95%D7%A6%D7%A8/switcher-runner-55/ 
 [switcher-runner-s11]: https://switcher.co.il/%D7%9E%D7%95%D7%A6%D7%A8/runner-lights-s11/
+[switcher-runner-s12]: https://switcher.co.il/%D7%9E%D7%95%D7%A6%D7%A8/runner-lights-s12/
