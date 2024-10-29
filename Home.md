@@ -19,7 +19,9 @@ You can get the token here: https://switcher.co.il/GetKey
 | Switcher Runner S11      | [product][switcher-runner-s11]      | 4.x.x                 |
 | Switcher Runner S12      | [product][switcher-runner-s12]      | 4.1.x                 |
 | Switcher Light SL01      | [product][switcher-light-sl01]      | 4.2.x                 |
-| Switcher Light SL01 Mini | [product][switcher-light-sl01-mini] | 4.2.x
+| Switcher Light SL01 Mini | [product][switcher-light-sl01-mini] | 4.2.x                 |
+| Switcher Light SL02      | [product][switcher-light-sl02]      | 4.3.x                 |
+| Switcher Light SL02 Mini | [product][switcher-light-sl02-mini] | 4.3.x
 
 [switcher-v2]: https://switcher.co.il/%D7%9E%D7%95%D7%A6%D7%A8/%d7%a1%d7%95%d7%95%d7%99%d7%a6%d7%a8/
 [switcher-mini]: https://switcher.co.il/%D7%9E%D7%95%D7%A6%D7%A8/switcher-mini/
@@ -33,3 +35,5 @@ You can get the token here: https://switcher.co.il/GetKey
 [switcher-runner-s12]: https://switcher.co.il/%D7%9E%D7%95%D7%A6%D7%A8/runner-lights-s12/
 [switcher-light-sl01]: https://switcher.co.il/%D7%9E%D7%95%D7%A6%D7%A8/switcher-light-sl01/
 [switcher-light-sl01-mini]: https://switcher.co.il/%D7%9E%D7%95%D7%A6%D7%A8/switcher-light-slmini01/
+[switcher-light-sl02]: https://switcher.co.il/%D7%9E%D7%95%D7%A6%D7%A8/switcher-light-sl02/
+[switcher-light-sl02-mini]: https://switcher.co.il/%D7%9E%D7%95%D7%A6%D7%A8/switcher-light-slmini02/
